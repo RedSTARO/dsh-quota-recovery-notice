@@ -1,0 +1,3 @@
+- insert:
+    - id: quota-recovery-notice
+      name: '@local/quota-recovery-notice'

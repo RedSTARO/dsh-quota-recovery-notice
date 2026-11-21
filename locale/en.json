@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Quota recovery notice",
+    "description": "Explain existing quota recovery waits, show their original retry time, and stop the current turn without another prompt."
+  }
+}
