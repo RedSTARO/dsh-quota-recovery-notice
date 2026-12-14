@@ -1,6 +1,6 @@
 # Quota recovery notice
 
-A version-pinned UI bundle for DSH **0.2.2-rc.1**. It replaces only the existing `conversation.chat.node` renderer keyed `model-retry`; it does not install a second recovery executor, inject prompts, call tools, or intercept approvals.
+A UI bundle for DSH **>=0.2.2-rc.1 <0.4.0-0** (verified against 0.3.0-rc.1). It replaces only the existing `conversation.chat.node` renderer keyed `model-retry`; it does not install a second recovery executor, inject prompts, call tools, or intercept approvals.
 
 ## Behavior
 

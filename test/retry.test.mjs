@@ -169,7 +169,7 @@ test('registration owns only its locale and existing keyed retry renderer', () =
 });
 test('manifest exports shipped resources, exact version, no install scripts or tool dependencies', () => {
   const manifest = JSON.parse(readFileSync(path.join(root, 'package.json'), 'utf8'));
-  assert.equal(manifest.engines.dsh, '0.2.2-rc.1');
+  assert.equal(manifest.engines.dsh, '>=0.2.2-rc.1 <0.4.0-0');
   assert.equal(manifest.dependencies, undefined);
   assert.deepEqual(Object.keys(manifest.scripts), ['test']);
   for (const resource of ['index.js', 'client.js', 'cordis.patch.yml', 'icon.svg', 'README.md', 'locale/en.json', 'locale/zh.json']) {
